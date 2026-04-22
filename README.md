@@ -25,7 +25,6 @@ Automatizar a irrigação com base em:
 - Relé
 
 ## 🖼️ Circuito
-![Circuito](docs/circuito.png)
-
+![Circuito](circuito.png)
 ## 🎥 Vídeo
 (coloque aqui o link depois)
