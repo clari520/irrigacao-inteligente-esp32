@@ -15,6 +15,11 @@ void setup() {
 void loop() {
   float umidade = dht.readHumidity();
 
+  if (isnan(umidade)) {
+  Serial.println("Erro ao ler DHT!");
+  return;
+}
+
   Serial.print("Umidade: ");
   Serial.println(umidade);
 
